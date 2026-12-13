@@ -1,0 +1,15 @@
+# videos (bring your own)
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# editor
+.vscode/
+.idea/
